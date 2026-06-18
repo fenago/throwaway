@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B1B3F" />
+
+    <!-- Primary SEO -->
+    <title>Bridgepoint Capital — Funded by Friday, Not "Maybe" in Six Weeks</title>
+    <meta
+      name="description"
+      content="Merchant cash advance for South Florida businesses doing $15K+/mo. Judged on your deposits, not your tax returns. Funds in as little as 24 hours. Soft check only."
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Bridgepoint Capital — Funded by Friday" />
+    <meta
+      property="og:description"
+      content="Your bank said no. Your deposits say yes. Working capital for South Florida operators in as little as 24 hours."
+    />
+    <meta property="og:image" content="/og-image.svg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Bridgepoint Capital — Funded by Friday" />
+    <meta
+      name="twitter:description"
+      content="Working capital for South Florida operators — judged on deposits, funded in days, with the cost on the table."
+    />
+
+    <!-- Fonts: Inter (UI/figures) + DM Serif Display (editorial headlines) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured data: Organization + LocalBusiness + FAQ -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "name": "Bridgepoint Capital",
+            "description": "Merchant cash advance funding for South Florida businesses, judged on deposits.",
+            "areaServed": ["Miami-Dade County", "Broward County", "Palm Beach County"]
+          },
+          {
+            "@type": "LocalBusiness",
+            "name": "Bridgepoint Capital",
+            "image": "/og-image.svg",
+            "telephone": "+1-305-555-0100",
+            "areaServed": "South Florida",
+            "priceRange": "$$"
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is a merchant cash advance a loan?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. A merchant cash advance is the purchase of a set amount of your future revenue at a discount, not a loan, line of credit, or security."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need to show tax returns?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. We look at your deposits over the last three months of bank statements, not your tax returns."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How fast can I be funded?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Funds can hit your account in as little as 24 hours after approval."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

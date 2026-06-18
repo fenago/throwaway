@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --dawn-gradient: linear-gradient(
+    120deg,
+    #0b1b3f 0%,
+    #1d4ed8 22%,
+    #f97316 52%,
+    #fb923c 66%,
+    #fbbf24 80%,
+    #14b8a6 100%
+  );
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-navy font-sans text-ink antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Tabular figures everywhere money is shown. */
+  .tnum {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: 'tnum';
+  }
+
+  /* Visible, high-contrast focus ring — never strip outline without a replacement. */
+  :focus-visible {
+    outline: 3px solid #06b6d4;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+}
+
+@layer components {
+  .container-content {
+    @apply mx-auto w-full max-w-content px-6 sm:px-8;
+  }
+
+  .text-dawn {
+    background: var(--dawn-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+
+  .bg-dawn {
+    background: var(--dawn-gradient);
+  }
+
+  /* Calm gradient shimmer used for loading the offer — "this is handled," never frantic. */
+  .shimmer {
+    background: linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.04) 25%,
+      rgba(255, 255, 255, 0.12) 50%,
+      rgba(255, 255, 255, 0.04) 75%
+    );
+    background-size: 200% 100%;
+    @apply animate-shimmer;
+  }
+}
+
+/* Range slider styling — orange thumb with white ring, on a dawn-tinted track. */
+input[type='range'] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #1d4ed8, #f97316, #fbbf24);
+  cursor: pointer;
+}
+input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 26px;
+  width: 26px;
+  border-radius: 9999px;
+  background: #f97316;
+  border: 4px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(11, 27, 63, 0.4);
+  transition: transform 150ms ease;
+}
+input[type='range']::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+input[type='range']::-moz-range-thumb {
+  height: 22px;
+  width: 22px;
+  border-radius: 9999px;
+  background: #f97316;
+  border: 4px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(11, 27, 63, 0.4);
+}
+
+/* Honor reduced-motion: disable the night→dawn parallax, tickers, and reveals. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
